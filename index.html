@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chapter 2 Biology Study Companion</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">BIOLOGY • EXAM I</p>
+      <h1>Chapter 2 Study Companion</h1>
+      <p class="subtitle">Chemistry of Life + Chapter 1 Retrieval Practice</p>
+    </div>
+    <button id="resetBtn" class="ghost">Reset Progress</button>
+  </header>
+
+  <main>
+    <section class="card dashboard">
+      <div>
+        <h2>Your Chapter 2 Quest</h2>
+        <p>Study one short section at a time. A few Chapter 1 questions are mixed in to keep earlier material active.</p>
+      </div>
+
+      <div class="stats">
+        <div><strong id="xp">0</strong><span>XP</span></div>
+        <div><strong id="bestStreak">0</strong><span>Best Streak</span></div>
+        <div><strong id="mastery">0%</strong><span>Section Mastery</span></div>
+      </div>
+
+      <div class="progress-label">
+        <span>Completed sections</span>
+        <span id="progressText">0 / 5</span>
+      </div>
+      <div class="progress"><div id="progressBar"></div></div>
+    </section>
+
+    <section class="source-note">
+      <strong>How this companion uses your study guide:</strong>
+      Chapter 2 is organized exactly around Sections A–E from the uploaded review sheet.
+      The study guide lists what must be known but usually does not provide the answers.
+      When this site gives a definition, calculation rule, or answer that is not written in the review sheet,
+      it is labeled <strong>Supplemental study support</strong>. Match your instructor's wording if class notes differ.
+    </section>
+
+    <section class="retrieval-banner card">
+      <div>
+        <p class="eyebrow">SPACED RETRIEVAL</p>
+        <h2>Chapter 1 Warm-Up</h2>
+        <p>Start with 3 quick Chapter 1 questions before moving into Chapter 2.</p>
+      </div>
+      <button id="startWarmup" class="primary">Start Warm-Up</button>
+      <div id="warmupQuiz"></div>
+    </section>
+
+    <section class="section-title">
+      <div>
+        <p class="eyebrow">CHAPTER 2</p>
+        <h2>Study by Section</h2>
+      </div>
+      <p>Each section has a short review, interactive practice, and a checkpoint.</p>
+    </section>
+
+    <div id="sectionCards" class="grid"></div>
+
+    <section id="studyPanel" class="card study-panel hidden">
+      <div class="panel-head">
+        <div>
+          <p id="panelEyebrow" class="eyebrow"></p>
+          <h2 id="panelTitle"></h2>
+        </div>
+        <button id="closePanel" class="ghost dark">Close</button>
+      </div>
+      <div id="notesArea"></div>
+      <div id="quizArea"></div>
+    </section>
+
+    <section class="card mixed">
+      <div>
+        <p class="eyebrow">SHORT STUDY SESSION</p>
+        <h2>5-Minute Mixed Review</h2>
+        <p>Five questions from Chapter 2, with occasional Chapter 1 retrieval.</p>
+      </div>
+      <button id="startMixed" class="primary">Start Mixed Review</button>
+      <div id="mixedQuiz"></div>
+    </section>
+
+    <section class="card boss">
+      <div>
+        <p class="eyebrow">CUMULATIVE</p>
+        <h2>Chapter 2 Boss Battle</h2>
+        <p>12 questions covering Sections A–E plus a few Chapter 1 retrieval questions.</p>
+      </div>
+      <button id="startBoss" class="primary">Start Boss Battle</button>
+      <div id="bossQuiz"></div>
+    </section>
+
+    <section class="card">
+      <p class="eyebrow">SMART REVIEW</p>
+      <h2>My Trouble Spots</h2>
+      <p>Missed concepts are saved here so the student knows exactly what to revisit.</p>
+      <div id="troubleSpots"></div>
+    </section>
+  </main>
+
+  <footer>
+    Built from the uploaded Chapter 2 Study Review Questions for Exam I, with selected Chapter 1 retrieval prompts.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
